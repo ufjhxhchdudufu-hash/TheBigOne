@@ -1,0 +1,11 @@
+{
+  "Name": "Ground Details",
+  "Version": "1.0.0",
+  "ApiVersion": "1.9.6",
+  "Description": "Pebbles and twigs on grass and sand",
+  "ScVersion": "2.4.0.0",
+  "Link": "",
+  "Author": "Me",
+  "PackageName": "ground.details",
+  "Dependencies": []
+}
